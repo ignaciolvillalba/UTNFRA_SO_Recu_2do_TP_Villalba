@@ -1,0 +1,9 @@
+---
+# tasks file for Sudoers_Villalba
+#
+- name: Permitir sudo sin clave al grupo GProfesores
+  community.general.sudoers:
+    name: GProfesores-nopasswd
+    group: GProfesores
+    commands: ALL
+    nopassword: true

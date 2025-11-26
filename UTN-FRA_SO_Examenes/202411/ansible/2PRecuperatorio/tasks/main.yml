@@ -1,0 +1,26 @@
+---
+# tasks file for 2PRecuperatorio
+
+# tasks file for 2PRecuperatorio
+
+- name: Crear grupo GProfesores
+  ansible.builtin.group:
+    name: GProfesores
+
+- name: Crear grupo GAlumnos
+  ansible.builtin.group:
+    name: GAlumnos
+
+- name: Crear usuario profesor en grupo GProfesores
+  ansible.builtin.user:
+    name: profesor
+    comment: Profesor
+    uid: 1040
+    group: GProfesores
+
+- name: Crear usuario alumno en grupo GAlumnos
+  ansible.builtin.user:
+    name: alumno
+    comment: Alumno
+    uid: 1041
+    group: GAlumnos

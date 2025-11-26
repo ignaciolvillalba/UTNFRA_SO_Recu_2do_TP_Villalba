@@ -1,0 +1,4 @@
+2025-11-26 05:33:16,254 p=3870 u=root n=ansible | - Role 2PRecuperatorio was created successfully
+2025-11-26 05:43:15,857 p=3884 u=root n=ansible | - Role Crea_Carpetas_Villalba was created successfully
+2025-11-26 05:48:43,917 p=3894 u=root n=ansible | - Role Cambia_Propiedad_Villalba was created successfully
+2025-11-26 05:55:09,119 p=3918 u=root n=ansible | - Role Sudoers_Villalba was created successfully
