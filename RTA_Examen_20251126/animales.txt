@@ -1,0 +1,5 @@
+20251126 - Animal: Pato - Habitat: TO
+20251126 - Animal: Perro - Habitat: TM
+20251126 - Animal: Gallina - Habitat: TO
+20251126 - Animal: Ballena - Habitat: AG
+20251126 - Animal: Gato - Habitat: TM
